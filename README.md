@@ -95,7 +95,7 @@ Validation results, 5-fold CV on the 1176 row training split (full table in [rep
 |---|---|---|---|---|
 | 0.810 | 0.500 | 0.395 | 0.681 | 0.782 |
 
-A few notes. The three logistic regression variants are within 0.004 ROC AUC of each other on validation, which is well inside the noise for a dataset this size, so there is no real evidence that the regularisation strength or dropping the rate columns matters. Logistic regression with `class_weight=balanced` is simply the only family that meets the recall threshold. The tree models have decent ROC AUC but low recall at the 0.5 cutoff: gradient boosting isn't class weighted and the deep random forest with no leaf-size limit overfits and barely predicts any leavers (validation recall 0.17). Tuning the decision threshold on the validation folds would probably help them, that is left as a next step.
+Notes: The three logistic regression variants are within 0.004 ROC AUC of each other on validation, which is well inside the noise for a dataset this size, so there is no real evidence that the regularisation strength or dropping the rate columns matters. Logistic regression with `class_weight=balanced` is simply the only family that meets the recall threshold. The tree models have decent ROC AUC but low recall at the 0.5 cutoff: gradient boosting isn't class weighted and the deep random forest with no leaf-size limit overfits and barely predicts any leavers (validation recall 0.17). Tuning the decision threshold on the validation folds would probably help them, that is left as a next step.
 
 ## Tests
 
