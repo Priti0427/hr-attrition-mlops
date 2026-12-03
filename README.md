@@ -1,6 +1,6 @@
 # HR Attrition - MLOps pipeline
 
-Predicts whether an employee will leave the company (IBM HR Analytics dataset) and wraps the model in the pieces you need to run it in production: data versioning with DVC, config-driven training, MLflow experiment tracking, a pytest suite, a GitHub Actions pipeline and drift monitoring with Evidently.
+Predicts whether an employee will leave the company (IBM HR Analytics dataset) and wraps the model in the pieces we need to run it in production: data versioning with DVC, config-driven training, MLflow experiment tracking, a pytest suite, a GitHub Actions pipeline and drift monitoring with Evidently.
 
 The model itself is simple (logistic regression / random forest / gradient boosting from scikit-learn). The point of the project is everything around it.
 
