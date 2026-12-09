@@ -66,7 +66,7 @@ Everything (paths, model, hyperparameters, CV folds, thresholds) comes from `con
 
 Recall has its own threshold because missing a leaver costs more than a false alarm, and gradient boosting for example gets a good ROC AUC while catching very few leavers.
 
-The validation metrics are what experiments are compared on. The test split is only there for the final number of the chosen model, it is never used to pick between runs.
+The validation metrics are what experiments are compared on. The test split is only there for the final number of the chosen model.
 
 ## Experiments
 
